@@ -1,30 +1,39 @@
-const menuToggle = document.getElementById("menuToggle");
-const navLinks = document.getElementById("navLinks");
+/* =====================================
+   SANDHIYA S - PORTFOLIO JAVASCRIPT
+===================================== */
 
-if (menuToggle && navLinks) {
-    menuToggle.addEventListener("click", () => {
+// Automatically update the copyright year
 
-        const isOpen = navLinks.classList.toggle("open");
+document.addEventListener("DOMContentLoaded", function () {
 
-        menuToggle.setAttribute(
-            "aria-expanded",
-            String(isOpen)
-        );
+  var yearElement = document.getElementById("year");
 
-    });
+  if (yearElement) {
+    yearElement.textContent = new Date().getFullYear();
+  }
 
-    navLinks.querySelectorAll("a").forEach((link) => {
+  // Add your actual LinkedIn and GitHub URLs here.
+  // Leave a value empty until you have the correct URL.
 
-        link.addEventListener("click", () => {
+  var PROFILE_LINKS = {
+    linkedin: "",
+    github: ""
+  };
 
-            navLinks.classList.remove("open");
+  var profileElements = document.querySelectorAll(".profile-link");
 
-            menuToggle.setAttribute(
-                "aria-expanded",
-                "false"
-            );
+  profileElements.forEach(function (link) {
+    var profileName = link.getAttribute("data-profile");
+    var profileUrl = PROFILE_LINKS[profileName];
 
-        });
+    if (profileUrl && profileUrl.trim() !== "") {
+      link.href = profileUrl;
+      link.target = "_blank";
+      link.rel = "noopener noreferrer";
+      link.hidden = false;
+    } else {
+      link.hidden = true;
+    }
+  });
 
-    });
-}
+});

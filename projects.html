@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Sandhiya S</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-row">
+    <a class="logo" href="index.html">Sandhiya  S</a>
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a class="active" href="projects.html">Projects</a>
+      <a href="education.html">Education</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main class="page-main">
+  <section class="page-heading">
+    <div class="container">
+      <p class="eyebrow">WHAT I HAVE BUILT</p>
+      <h1>My Projects</h1>
+      <p>A selection of projects developed through practical learning and exploration</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container project-grid">
+
+      <article class="project-card">
+        <span class="project-index">PROJECT 01</span>
+        <h2>Fake News Detection System</h2>
+        <ul class="tag-list">
+          <li>Machine Learning</li><li>NLP</li><li>Python</li>
+        </ul>
+        <ul class="project-points">
+          <li>Built an ML and NLP system that classifies news as real or fake.</li>
+          <li>Cleaned text using tokenization, stop-word removal and lemmatization.</li>
+          <li>Used TF-IDF features with classification models.</li>
+          <li>Measured results using accuracy, precision, recall and a confusion matrix.</li>
+          <li>Designed a modular pipeline so models can be swapped easily.</li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <span class="project-index">PROJECT 02</span>
+        <h2>Explainable Grammar Coach</h2>
+        <ul class="tag-list">
+          <li>Machine Learning</li><li>NLP</li>
+        </ul>
+        <ul class="project-points">
+          <li>Built an NLP grammar-checking tool that identifies errors and explains corrections in plain language.</li>
+          <li>Mapped each issue to its corresponding grammar rule.</li>
+          <li>Designed to help users understand the reason behind each correction.</li>
+        </ul>
+      </article>
+
+      <article class="project-card">
+        <span class="project-index">PROJECT 03</span>
+        <h2>Eco Grocery</h2>
+        <ul class="tag-list">
+          <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React.js</li><li>Node.js</li>
+        </ul>
+        <ul class="project-points">
+          <li>Built a responsive grocery shopping website with a real-time cart and product filtering.</li>
+          <li>Connected the frontend and backend through RESTful APIs.</li>
+          <li>Used modular React components to organise the application.</li>
+        </ul>
+      </article>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">© <span id="year"></span> Sandhiya S</div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
